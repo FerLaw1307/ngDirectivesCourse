@@ -1,0 +1,13 @@
+<main>
+  <app-recursos-aprendizaje />
+
+  <hr />
+
+  <app-autenticacion />
+  @if(isAdmin()){
+  <p>Solo los administradores verán esto</p>
+  }
+  <!-- <p *ngIf="isAdmin()">
+      Solo los administradores verán esto
+    </p> -->
+</main>
