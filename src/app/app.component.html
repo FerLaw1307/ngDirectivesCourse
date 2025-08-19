@@ -1,9 +1,9 @@
 <main>
-  <app-recursos-aprendizaje />
+  <app-recursos-aprendizaje  />
 
   <hr />
 
-  <app-autenticacion />
+  <app-autenticacion  />
   <!-- @if(isAdmin()){
     <p>Solo los administradores verán esto</p>
   } -->
@@ -20,13 +20,13 @@
     sintaxis mas corta.
     -->
 
-  <p *appAuthentication="'admin'" class="contenido-protegido">
+  <p *appAuthentication="'admin'"  class="contenido-protegido">
     Solo los administradores verán esto.
   </p>
-  <p *appAuthentication="'usuario'" class="autenticado">
+  <p *appAuthentication="'usuario'"  class="autenticado">
     Los usuarios regulares verán esto.
   </p>
-  <p *appAuthentication="'invitado'" class="no-autenticado">
+  <p *appAuthentication="'invitado'"  class="no-autenticado">
     Los usuarios regulares verán esto.
   </p>
 </main>

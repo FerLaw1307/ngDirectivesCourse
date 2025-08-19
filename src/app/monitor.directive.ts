@@ -1,11 +1,19 @@
-import { Directive } from '@angular/core';
+import { Directive, ElementRef, inject } from '@angular/core';
 
 @Directive({
   selector: '[appMonitor]',
-  standalone: true
+  standalone: true,
+  host:{
+    '(click)': 'onMonitoring()'
+  }
 })
 export class MonitorDirective {
 
-  constructor() { }
+  private elementRef = inject(ElementRef);
+
+  onMonitoring(){
+    console.log("Click on console");
+    console.log(this.elementRef.nativeElement);
+  }
  
 }

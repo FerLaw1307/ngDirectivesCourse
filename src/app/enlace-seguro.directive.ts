@@ -1,4 +1,5 @@
 import { Directive, ElementRef, inject, input } from '@angular/core';
+import { MonitorDirective } from './monitor.directive';
 
 //ng g directive | ng g d
 //configuración minima para una directiva selector y stand alone.
@@ -9,6 +10,7 @@ import { Directive, ElementRef, inject, input } from '@angular/core';
   host: {
     '(click)': 'alConfirmarSalirPagina($event)',
   },
+  hostDirectives:[MonitorDirective]
 })
 export class EnlaceSeguroDirective {
   parametroConsulta = input('miapp', { alias: 'appEnlaceSeguro' });
