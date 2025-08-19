@@ -15,7 +15,6 @@ export class EnlaceSeguroDirective {
   private referenciaElementoHost = inject<ElementRef<HTMLAnchorElement>>(ElementRef);
 
   constructor() {
-    console.log('La directiva del enlace esta activa.');
   }
 
   alConfirmarSalirPagina(event: MouseEvent) {

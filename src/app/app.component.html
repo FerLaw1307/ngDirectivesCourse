@@ -4,10 +4,29 @@
   <hr />
 
   <app-autenticacion />
-  @if(isAdmin()){
-  <p>Solo los administradores verán esto</p>
-  }
+  <!-- @if(isAdmin()){
+    <p>Solo los administradores verán esto</p>
+  } -->
   <!-- <p *ngIf="isAdmin()">
       Solo los administradores verán esto
+      sintactic suggar forma que el código luzca mas limpio *
     </p> -->
+  <!-- <ng-template appAuthentication="admin">
+      <p>Solo los administradores verán esto</p>
+    </ng-template> -->
+  <!-- 
+    El * hace que se añada ng-template automaticamente de forma que no necesitamos poner todo el tag 
+    tabien va a configurar automaticamente la vinculacion de propiedades como si usaramos corchetes [] 
+    sintaxis mas corta.
+    -->
+
+  <p *appAuthentication="'admin'" class="contenido-protegido">
+    Solo los administradores verán esto.
+  </p>
+  <p *appAuthentication="'usuario'" class="autenticado">
+    Los usuarios regulares verán esto.
+  </p>
+  <p *appAuthentication="'invitado'" class="no-autenticado">
+    Los usuarios regulares verán esto.
+  </p>
 </main>
